@@ -1,0 +1,27 @@
+
+# Resultados de compilacion
+bin/
+obj/
+*.o
+*.obj
+*.exe
+
+# Estado personal de Code::Blocks
+*.layout
+*.depend
+
+# Documentacion generada por Doxygen (la escrita a mano SI se sube)
+html/
+latex/
+
+# Archivos de otros editores
+.vscode/
+.idea/
+.vs/
+*.user
+.claude/
+
+# Basura del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
